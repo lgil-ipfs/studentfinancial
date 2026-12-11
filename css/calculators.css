@@ -5,13 +5,13 @@
 /* --- Calculators Index: Page Header --- */
 .page-header {
     padding: 100px 0 80px;
-    background: linear-gradient(135deg, var(--primary) 0%, #0d4a3a 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, #130000 100%);
     color: white;
     text-align: center;
 }
 
 .page-header h1 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: clamp(2.5rem, 5vw, 3.5rem);
     color: white;
     margin-bottom: 16px;
@@ -41,7 +41,7 @@
     background: transparent;
     cursor: pointer;
     font-weight: 600;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 0.95rem;
     transition: all 0.2s;
 }
@@ -93,7 +93,7 @@
 }
 
 .calc-tile h3 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: 1.35rem;
     color: var(--primary);
     margin-bottom: 12px;
@@ -116,7 +116,7 @@
 
 /* --- Individual Calculator Page Hero --- */
 .calc-hero {
-    background: linear-gradient(135deg, var(--primary) 0%, #0d4a3a 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, #130000 100%);
     padding: 72px 0 56px;
     color: white;
 }
@@ -136,7 +136,7 @@
 .calc-hero .back-link:hover { color: white; }
 
 .calc-hero h1 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: clamp(1.9rem, 4vw, 2.7rem);
     color: white;
     margin-bottom: 10px;
@@ -216,7 +216,7 @@
 .calc-panel:last-child { margin-bottom: 0; }
 
 .calc-panel-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: 1.15rem;
     color: var(--primary);
     margin-bottom: 20px;
@@ -241,20 +241,20 @@
 }
 
 .stat-block {
-    background: #f0f7f5;
+    background: #FBF7EF;
     border-radius: 16px;
     padding: 20px;
-    border: 1px solid rgba(26,107,90,0.1);
+    border: 1px solid rgba(107, 15, 17,0.1);
 }
 
 .stat-block.accent {
     background: #fff5eb;
-    border-color: rgba(232,160,32,0.2);
+    border-color: rgba(222, 170, 49,0.2);
 }
 
 .stat-block.danger {
     background: #fff0ee;
-    border-color: rgba(232,97,74,0.15);
+    border-color: rgba(203, 32, 38,0.15);
 }
 
 .stat-label {
@@ -268,13 +268,13 @@
 
 .stat-value {
     font-size: 1.6rem;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-weight: 700;
     color: var(--primary);
     line-height: 1.1;
 }
 
-.stat-value.accent { color: var(--secondary); }
+.stat-value.accent { color: var(--text); }
 .stat-value.danger { color: var(--accent); }
 
 /* --- Form Fields --- */
@@ -297,7 +297,7 @@
     border: 1.5px solid #E0E0E0;
     border-radius: 12px;
     font-size: 0.97rem;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     background: white;
     transition: border-color 0.2s, box-shadow 0.2s;
     color: var(--text);
@@ -308,12 +308,12 @@
 .field-group select:focus {
     border-color: var(--primary);
     outline: none;
-    box-shadow: 0 0 0 3px rgba(26,107,90,0.09);
+    box-shadow: 0 0 0 3px rgba(107, 15, 17,0.09);
 }
 
 /* --- Result Callout --- */
 .result-callout {
-    background: linear-gradient(135deg, #e6f3f0, #f0f7f5);
+    background: linear-gradient(135deg, #F9EFD8, #FBF7EF);
     border-left: 4px solid var(--primary);
     border-radius: 0 16px 16px 0;
     padding: 22px 26px;
@@ -335,7 +335,7 @@
 }
 
 .result-callout .rc-value {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: 2.2rem;
     font-weight: 700;
     color: var(--primary);
@@ -353,7 +353,7 @@
 }
 
 .info-box h3 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     color: var(--primary);
     font-size: 1.25rem;
     margin-bottom: 12px;
@@ -379,7 +379,7 @@
 }
 
 .success-banner {
-    background: #e6f3f0;
+    background: #F9EFD8;
     border-left: 4px solid var(--primary);
     border-radius: 0 12px 12px 0;
     padding: 14px 18px;
@@ -452,7 +452,7 @@ input[type="range"].styled-range::-webkit-slider-thumb {
     background: var(--primary);
     border-radius: 50%;
     cursor: pointer;
-    box-shadow: 0 2px 8px rgba(26,107,90,0.35);
+    box-shadow: 0 2px 8px rgba(107, 15, 17,0.35);
 }
 
 /* --- Debt Compare: Strategy Cards --- */
@@ -474,7 +474,7 @@ input[type="range"].styled-range::-webkit-slider-thumb {
 }
 
 .compare-card.avalanche {
-    background: #e6f3f0;
+    background: #F9EFD8;
     border: 2px solid var(--primary);
 }
 
@@ -496,7 +496,7 @@ input[type="range"].styled-range::-webkit-slider-thumb {
 .compare-card.snowball .compare-tag  { color: #4A6FA5; }
 
 .compare-card .compare-name {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 20px;
@@ -512,7 +512,7 @@ input[type="range"].styled-range::-webkit-slider-thumb {
 .compare-stat strong {
     display: block;
     font-size: 1.3rem;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
 }
 
 /* --- Debt Row (multi-debt input) --- */
@@ -549,7 +549,7 @@ input[type="range"].styled-range::-webkit-slider-thumb {
     border: 1.5px solid #E0E0E0;
     border-radius: 10px;
     font-size: 0.92rem;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     background: white;
     box-sizing: border-box;
     transition: border-color 0.2s;
@@ -586,21 +586,21 @@ input[type="range"].styled-range::-webkit-slider-thumb {
 
 .add-debt-btn {
     background: none;
-    border: 2px dashed rgba(26,107,90,0.35);
+    border: 2px dashed rgba(107, 15, 17,0.35);
     color: var(--primary);
     font-weight: 700;
     padding: 12px;
     width: 100%;
     border-radius: 12px;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 0.9rem;
     transition: all 0.2s;
     margin-top: 4px;
 }
 
 .add-debt-btn:hover {
-    background: rgba(26,107,90,0.05);
+    background: rgba(107, 15, 17,0.05);
     border-color: var(--primary);
 }
 

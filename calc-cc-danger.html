@@ -7,7 +7,7 @@
     <meta name="description" content="See exactly how much your credit card balance really costs when you only pay the minimum. Built for Canadian students.">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/calculators.css">
-    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="icon" type="image/png" href="assets/ip-logo.png">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -99,7 +99,7 @@
                             <canvas id="ccChart" height="280"></canvas>
                             <div class="chart-legend" id="cc-legend">
                                 <div class="legend-item">
-                                    <div class="legend-dot" style="background: #E8614A;"></div>
+                                    <div class="legend-dot" style="background: #CB2026;"></div>
                                     Minimum payments only
                                 </div>
                             </div>
@@ -187,8 +187,8 @@
                 {
                     label: 'Min payment only',
                     data: minOnly.history,
-                    borderColor: '#E8614A',
-                    backgroundColor: 'rgba(232,97,74,0.08)',
+                    borderColor: '#CB2026',
+                    backgroundColor: 'rgba(203, 32, 38,0.08)',
                     fill: true,
                     tension: 0.35,
                     pointRadius: 0
@@ -199,8 +199,8 @@
                 datasets.push({
                     label: 'With extra $' + extra + '/mo',
                     data: extraHistory,
-                    borderColor: '#1A6B5A',
-                    backgroundColor: 'rgba(26,107,90,0.08)',
+                    borderColor: '#6B0F11',
+                    backgroundColor: 'rgba(107, 15, 17,0.08)',
                     fill: true,
                     tension: 0.35,
                     pointRadius: 0
@@ -233,9 +233,9 @@
 
             // Update legend
             const legend = document.getElementById('cc-legend');
-            legend.innerHTML = `<div class="legend-item"><div class="legend-dot" style="background:#E8614A;"></div>Minimum payments only</div>`;
+            legend.innerHTML = `<div class="legend-item"><div class="legend-dot" style="background:#CB2026;"></div>Minimum payments only</div>`;
             if (withExtra) {
-                legend.innerHTML += `<div class="legend-item"><div class="legend-dot" style="background:#1A6B5A;"></div>With extra $${extra}/mo</div>`;
+                legend.innerHTML += `<div class="legend-item"><div class="legend-dot" style="background:#6B0F11;"></div>With extra $${extra}/mo</div>`;
             }
         }
 

@@ -3,7 +3,7 @@
 
 const sections = [
   {
-    id: 'cashflow', title: 'Cash Flow & Budgeting', color: '#1A6B5A',
+    id: 'cashflow', title: 'Cash Flow & Budgeting', color: '#6B0F11',
     description: "We'll start by looking at how you manage your day-to-day money — the foundation of all financial wellness.",
     questions: [
       {
@@ -59,7 +59,7 @@ const sections = [
     ]
   },
   {
-    id: 'debt', title: 'Debt & Credit', color: '#E8614A',
+    id: 'debt', title: 'Debt & Credit', color: '#CB2026',
     description: "Understanding your debt and credit health is critical for long-term financial stability. Let's see where you stand.",
     questions: [
       {
@@ -115,7 +115,7 @@ const sections = [
     ]
   },
   {
-    id: 'savings', title: 'Savings & Investing', color: '#E8A020',
+    id: 'savings', title: 'Savings & Investing', color: '#DEAA31',
     description: "Saving and investing are how you build wealth over time. We'll also assess your risk tolerance to identify your investor profile.",
     questions: [
       {
@@ -286,11 +286,11 @@ const sections = [
 
 const wellnessLevels = [
   {
-    min: 0, max: 30, label: 'Financial Distress', color: '#E8614A', bg: '#fdf2f0',
+    min: 0, max: 30, label: 'Financial Distress', color: '#CB2026', bg: '#fdf2f0',
     description: "You're in a genuinely challenging place right now — and acknowledging that takes real courage. The financial stress you're feeling is valid and completely understandable. This is exactly where free, judgment-free support can make the biggest difference. You don't have to figure this out alone, and you don't need to have it all together before reaching out."
   },
   {
-    min: 31, max: 50, label: 'Financial Fragility', color: '#E8A020', bg: '#fff9f0',
+    min: 31, max: 50, label: 'Financial Fragility', color: '#DEAA31', bg: '#fff9f0',
     description: "Your finances have some real gaps that are creating stress in your day-to-day life. The good news: you're at a stage where a few targeted, consistent changes can build meaningful stability relatively quickly. You have a foundation to work from — it just needs strengthening. Start with one area at a time, and don't try to fix everything at once."
   },
   {
@@ -298,11 +298,11 @@ const wellnessLevels = [
     description: "You've built a reasonable financial foundation — you're covering your basics and have some self-awareness about your money. There's significant room to grow, and you may not yet be making the most of key Canadian tools like TFSAs or optimized debt repayment strategies. With some focused effort, you can move from stability to security."
   },
   {
-    min: 66, max: 80, label: 'Financial Security', color: '#48a887', bg: '#f0f7f5',
+    min: 66, max: 80, label: 'Financial Security', color: '#48a887', bg: '#FBF7EF',
     description: "You're in a genuinely strong position relative to most students. You've developed good money habits and are thinking ahead with real intention. Your next phase is about optimizing — investing smarter, setting clearer long-term goals, and proactively managing the stress that still shows up. You're building real momentum."
   },
   {
-    min: 81, max: 100, label: 'Financial Confidence', color: '#1A6B5A', bg: '#e8f4f1',
+    min: 81, max: 100, label: 'Financial Confidence', color: '#2E7D32', bg: '#F9EFD8',
     description: "You demonstrate excellent financial wellness for a student — this is genuinely impressive. You think ahead, manage your money with intention, and have developed healthy habits and perspectives. Your focus now should be on optimizing: maximizing TFSA/RRSP contributions, investing with purpose, and continuing to grow your financial knowledge."
   }
 ];

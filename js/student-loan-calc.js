@@ -269,7 +269,7 @@ function recalculate(resetSlider = false) {
         currTotalBal += mInt;
         
         graceRows.push(`
-            <tr style="background: rgba(26,107,90,0.05); color: var(--muted);">
+            <tr style="background: rgba(107, 15, 17,0.05); color: var(--muted);">
                 <td style="padding: 8px;">Month ${i} (Grace)</td>
                 <td style="padding: 8px;">$0.00</td>
                 <td style="padding: 8px;">$${mInt.toFixed(2)}</td>

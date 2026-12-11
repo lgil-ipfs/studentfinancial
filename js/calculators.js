@@ -49,12 +49,12 @@ const calcBudget = () => {
         expenses = housing + groceries + utilities + transport + dining + subs + debt + misc;
         data = [housing, groceries, utilities, transport, dining, subs, debt, misc];
         labels = ['Housing', 'Groceries', 'Utilities', 'Transport', 'Dining', 'Subs', 'Debt', 'Misc'];
-        colors = ['#1A6B5A', '#2D8A70', '#E8614A', '#F2994A', '#F2C94C', '#27AE60', '#2F80ED', '#9B51E0'];
+        colors = ['#6B0F11', '#CB2026', '#CB2026', '#F2994A', '#F2C94C', '#27AE60', '#2F80ED', '#9B51E0'];
     } else {
         expenses = parseFloat(document.getElementById('budget-expenses')?.value) || 0;
         data = [expenses, Math.max(0, income - expenses)];
         labels = ['Expenses', 'Surplus'];
-        colors = ['#E8614A', '#1A6B5A'];
+        colors = ['#CB2026', '#6B0F11'];
     }
 
     const diff = income - expenses;
@@ -127,7 +127,7 @@ const calcNetWorth = () => {
             labels: ['Assets', 'Liabilities'],
             datasets: [{
                 data: [assets, liabilities],
-                backgroundColor: ['#1A6B5A', '#E8614A'],
+                backgroundColor: ['#6B0F11', '#CB2026'],
                 borderRadius: 8
             }]
         },
@@ -194,8 +194,8 @@ const calcTFSA = () => {
             datasets: [{
                 label: 'Projected TFSA Value',
                 data: history,
-                borderColor: '#1A6B5A',
-                backgroundColor: 'rgba(26, 107, 90, 0.1)',
+                borderColor: '#6B0F11',
+                backgroundColor: 'rgba(107, 15, 17, 0.1)',
                 fill: true,
                 tension: 0.4
             }]

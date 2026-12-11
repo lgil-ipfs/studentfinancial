@@ -78,7 +78,7 @@
 }
 
 .pull-quote {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-style: italic;
     font-size: 1.5rem;
     color: var(--primary);
@@ -92,7 +92,7 @@
     background: var(--white);
     border-radius: 20px;
     padding: 32px;
-    border: 1px solid rgba(26, 107, 90, 0.1);
+    border: 1px solid rgba(107, 15, 17, 0.1);
     margin: 48px 0;
 }
 
@@ -110,7 +110,7 @@
     border-radius: 24px;
     padding: 48px;
     margin: 100px 0;
-    box-shadow: 0 10px 40px rgba(26, 107, 90, 0.1);
+    box-shadow: 0 10px 40px rgba(107, 15, 17, 0.1);
     border: 2px solid var(--primary);
 }
 
@@ -139,7 +139,7 @@
     font-weight: 600;
     margin-bottom: 32px;
     color: var(--text);
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
 }
 
 .quiz-options {
@@ -159,14 +159,14 @@
     background: transparent;
     width: 100%;
     text-align: left;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 1rem;
     font-weight: 500;
 }
 
 .quiz-option:hover {
     border-color: var(--primary);
-    background: rgba(26, 107, 90, 0.05);
+    background: rgba(107, 15, 17, 0.05);
 }
 
 .quiz-option.correct {
@@ -241,7 +241,7 @@
     font-weight: 700;
     color: var(--primary);
     margin: 24px 0;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
 }
 
 @keyframes fadeIn {

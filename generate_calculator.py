@@ -51,7 +51,7 @@ html_insertion = """
 
                         <div style="background: var(--bg); padding: 24px; border-radius: 12px; text-align: center;">
                             <label style="font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 8px;">Total Monthly Payment</label>
-                            <div style="font-size: 2.5rem; font-family: 'Fraunces', serif; color: var(--primary); font-weight: 700; margin-bottom: 16px;" id="slc-slider-value-display">
+                            <div style="font-size: 2.5rem; font-family: 'Libre Baskerville', serif; color: var(--primary); font-weight: 700; margin-bottom: 16px;" id="slc-slider-value-display">
                                 $0
                             </div>
                             <input type="range" id="slc-payment-slider" min="0" max="2000" value="0" style="width: 100%; cursor: pointer;">
@@ -65,21 +65,21 @@ html_insertion = """
                     <!-- OUTPUTS -->
                     <div>
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px;">
-                            <div style="background: #f0f7f5; padding: 20px; border-radius: 12px; border: 1px solid rgba(26,107,90,0.1);">
+                            <div style="background: #FBF7EF; padding: 20px; border-radius: 12px; border: 1px solid rgba(107, 15, 17,0.1);">
                                 <div style="font-size: 0.85rem; color: var(--muted); font-weight: 700; text-transform: uppercase;">Total Balance</div>
-                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Fraunces', serif;" id="slc-out-balance">$0</div>
+                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Libre Baskerville', serif;" id="slc-out-balance">$0</div>
                             </div>
-                            <div style="background: #f0f7f5; padding: 20px; border-radius: 12px; border: 1px solid rgba(26,107,90,0.1);">
+                            <div style="background: #FBF7EF; padding: 20px; border-radius: 12px; border: 1px solid rgba(107, 15, 17,0.1);">
                                 <div style="font-size: 0.85rem; color: var(--muted); font-weight: 700; text-transform: uppercase;">Time to Payoff</div>
-                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Fraunces', serif;" id="slc-out-time">0 yrs 0 mos</div>
+                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Libre Baskerville', serif;" id="slc-out-time">0 yrs 0 mos</div>
                             </div>
-                            <div style="background: #fff5eb; padding: 20px; border-radius: 12px; border: 1px solid rgba(232,160,32,0.2);">
+                            <div style="background: #fff5eb; padding: 20px; border-radius: 12px; border: 1px solid rgba(222, 170, 49,0.2);">
                                 <div style="font-size: 0.85rem; color: var(--muted); font-weight: 700; text-transform: uppercase;">Total Interest</div>
-                                <div style="font-size: 1.8rem; color: var(--secondary); font-weight: 700; font-family: 'Fraunces', serif;" id="slc-out-interest">$0</div>
+                                <div style="font-size: 1.8rem; color: var(--secondary); font-weight: 700; font-family: 'Libre Baskerville', serif;" id="slc-out-interest">$0</div>
                             </div>
-                            <div style="background: #f0f7f5; padding: 20px; border-radius: 12px; border: 1px solid rgba(26,107,90,0.1);">
+                            <div style="background: #FBF7EF; padding: 20px; border-radius: 12px; border: 1px solid rgba(107, 15, 17,0.1);">
                                 <div style="font-size: 0.85rem; color: var(--muted); font-weight: 700; text-transform: uppercase;">Interest Saved</div>
-                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Fraunces', serif;" id="slc-out-saved">$0</div>
+                                <div style="font-size: 1.8rem; color: var(--primary); font-weight: 700; font-family: 'Libre Baskerville', serif;" id="slc-out-saved">$0</div>
                             </div>
                         </div>
 
@@ -94,7 +94,7 @@ html_insertion = """
                             </div>
                         </div>
 
-                        <div id="slc-callout" style="display: none; background: #e6f3f0; border-left: 4px solid var(--primary); padding: 16px; border-radius: 0 8px 8px 0; font-size: 0.95rem; margin-bottom: 24px; color: var(--text);">
+                        <div id="slc-callout" style="display: none; background: #F9EFD8; border-left: 4px solid var(--primary); padding: 16px; border-radius: 0 8px 8px 0; font-size: 0.95rem; margin-bottom: 24px; color: var(--text);">
                             <!-- Dynamic text -->
                         </div>
 

@@ -1,17 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..800;1,400&family=Libre+Baskerville:ital,wght@0,400..700;1,400&family=Crimson+Pro:wght@600&display=swap');
 
 :root {
-    --primary: #1A6B5A;
-    --primary-light: #248c77;
-    --secondary: #E8A020;
-    --secondary-light: #f5b94d;
-    --accent: #E8614A;
-    --bg: #FAF7F2;
-    --text: #2D2D2D;
-    --muted: #7A8A85;
+    --primary: #6B0F11;
+    --primary-light: #CB2026;
+    --secondary: #DEAA31;
+    --secondary-light: #EBCB80;
+    --accent: #CB2026;
+    --bg: #F8F7F7;
+    --text: #130000;
+    --muted: #4A4444;
     --white: #FFFFFF;
-    --shadow: 0 4px 20px rgba(26, 107, 90, 0.08);
-    --shadow-hover: 0 10px 30px rgba(26, 107, 90, 0.12);
+    --shadow: 0 4px 20px rgba(107, 15, 17, 0.08);
+    --shadow-hover: 0 10px 30px rgba(107, 15, 17, 0.12);
     --radius: 16px;
     --transition: all 0.3s ease;
 }
@@ -23,7 +23,7 @@
 }
 
 body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     background-color: var(--bg);
     color: var(--text);
     line-height: 1.6;
@@ -31,7 +31,7 @@ body {
 }
 
 h1, h2, h3, h4, .display-font {
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     font-weight: 600;
 }
 
@@ -74,7 +74,7 @@ img {
     cursor: pointer;
     transition: var(--transition);
     border: none;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 1rem;
     text-align: center;
 }
@@ -87,18 +87,18 @@ img {
 .btn-primary:hover {
     background-color: var(--primary-light);
     transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(26, 107, 90, 0.3);
+    box-shadow: 0 4px 15px rgba(107, 15, 17, 0.3);
 }
 
 .btn-secondary {
     background-color: var(--secondary);
-    color: var(--text);
+    color: var(--white);
 }
 
 .btn-secondary:hover {
-    background-color: var(--secondary-light);
+    background-color: var(--secondary);
     transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(232, 160, 32, 0.3);
+    box-shadow: 0 4px 15px rgba(222, 170, 49, 0.3);
 }
 
 .btn-outline {
@@ -189,14 +189,15 @@ nav {
 }
 
 .logo-text {
-    font-family: 'Fraunces', serif;
-    font-weight: 700;
+    font-family: 'Crimson Pro', serif;
+    font-weight: 600;
+    letter-spacing: 0.04em;
     font-size: 1.3rem;
     color: var(--primary);
 }
 
 .logo-subtext {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight: 500;
     font-size: 0.68rem;
     color: #999;
@@ -259,8 +260,8 @@ nav {
 .trust-bar {
     background: var(--white);
     padding: 12px 0;
-    border-top: 1px solid rgba(26, 107, 90, 0.1);
-    border-bottom: 1px solid rgba(26, 107, 90, 0.1);
+    border-top: 1px solid rgba(107, 15, 17, 0.1);
+    border-bottom: 1px solid rgba(107, 15, 17, 0.1);
 }
 
 .trust-bar-content {
@@ -296,9 +297,9 @@ input, select, textarea {
     width: 100%;
     padding: 14px 20px;
     border-radius: 12px;
-    border: 1px solid rgba(26, 107, 90, 0.2);
+    border: 1px solid rgba(107, 15, 17, 0.2);
     background: var(--bg);
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 1rem;
     transition: var(--transition);
 }
@@ -307,14 +308,14 @@ input:focus, select:focus, textarea:focus {
     outline: none;
     border-color: var(--primary);
     background: var(--white);
-    box-shadow: 0 0 0 4px rgba(26, 107, 90, 0.05);
+    box-shadow: 0 0 0 4px rgba(107, 15, 17, 0.05);
 }
 
 /* Footer */
 footer {
     background-color: var(--bg);
     padding: 80px 0 40px;
-    border-top: 1px solid rgba(26, 107, 90, 0.1);
+    border-top: 1px solid rgba(107, 15, 17, 0.1);
 }
 
 .footer-grid {
@@ -355,7 +356,7 @@ footer {
     align-items: center;
     gap: 16px;
     padding-top: 40px;
-    border-top: 1px solid rgba(26, 107, 90, 0.1);
+    border-top: 1px solid rgba(107, 15, 17, 0.1);
 }
 
 .footer-affiliate-logo {
@@ -408,7 +409,7 @@ footer {
 /* Redesigned Sections */
 .subheading {
     display: inline-block;
-    color: var(--secondary);
+    color: var(--primary);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -522,7 +523,7 @@ footer {
     display: block;
     font-size: 2.5rem;
     font-weight: 800;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
     line-height: 1;
 }
 
@@ -557,7 +558,7 @@ footer {
 .card-featured {
     grid-column: span 8;
     grid-row: span 2;
-    background: #f0f7f5;
+    background: #FBF7EF;
 }
 
 .card-learn {
@@ -569,7 +570,7 @@ footer {
 .card-tools {
     grid-column: span 4;
     grid-row: span 1;
-    background: #f0f4f8; /* subtle blue */
+    background: #F5ECD9; /* subtle gold */
 }
 
 .card-plan {
@@ -581,7 +582,7 @@ footer {
 .card-check {
     grid-column: span 4;
     grid-row: span 1;
-    background: #f5f0fd; /* subtle purple */
+    background: #F3EBEB; /* subtle maroon */
 }
 
 /* Tag styling */
@@ -660,7 +661,7 @@ footer {
 
 .resource-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 30px 60px rgba(26, 107, 90, 0.15);
+    box-shadow: 0 30px 60px rgba(107, 15, 17, 0.15);
 }
 
 .resource-card:hover .card-image-bg {
@@ -704,8 +705,8 @@ footer {
     right: 0;
     width: 65%;
     height: 100%;
-    background: linear-gradient(to right, var(--bg) 0%, var(--bg) 20%, rgba(250, 247, 242, 0) 78%, rgba(250, 247, 242, 0) 100%),
-                linear-gradient(to bottom, rgba(250, 247, 242, 0) 60%, var(--bg) 100%);
+    background: linear-gradient(to right, var(--bg) 0%, var(--bg) 20%, rgba(248, 247, 247, 0) 78%, rgba(248, 247, 247, 0) 100%),
+                linear-gradient(to bottom, rgba(248, 247, 247, 0) 60%, var(--bg) 100%);
     z-index: 1;
     pointer-events: none;
 }
@@ -937,7 +938,7 @@ footer {
 }
 
 .financial-term:hover {
-    background-color: rgba(26, 107, 90, 0.1);
+    background-color: rgba(107, 15, 17, 0.1);
     border-radius: 4px;
 }
 
@@ -955,7 +956,7 @@ footer {
     opacity: 0;
     transform: translateY(10px);
     transition: opacity 0.3s ease, transform 0.3s ease;
-    border: 1px solid rgba(26, 107, 90, 0.1);
+    border: 1px solid rgba(107, 15, 17, 0.1);
     font-size: 0.95rem;
 }
 
@@ -976,7 +977,7 @@ footer {
 .financial-term-popup .popup-header strong {
     color: var(--primary);
     font-size: 1.1rem;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
 }
 
 .financial-term-popup .close-btn {
@@ -996,7 +997,7 @@ footer {
 
 .financial-term-popup .popup-link {
     display: inline-block;
-    color: var(--secondary);
+    color: var(--primary);
     font-weight: 700;
     font-size: 0.9rem;
 }

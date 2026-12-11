@@ -6,17 +6,17 @@
     <title>Student Budget Builder | StudentFinancial.ca</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/calculators.css">
-    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="icon" type="image/png" href="assets/ip-logo.png">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <style>
         :root {
-            --brand-navy: #1a2b3b;
-            --brand-teal: #1A6B5A;
-            --brand-teal-light: #4DA191;
-            --brand-gold: #E8A020;
+            --brand-navy: #130000;
+            --brand-teal: #6B0F11;
+            --brand-teal-light: #EBCB80;
+            --brand-gold: #DEAA31;
             --brand-slate: #546e7a;
-            --brand-red: #E8614A;
+            --brand-red: #CB2026;
             --brand-amber: #f2994a;
         }
 
@@ -66,7 +66,7 @@
 
         .quiz-opt:hover {
             border-color: var(--brand-teal);
-            background: rgba(26, 107, 90, 0.05);
+            background: rgba(107, 15, 17, 0.05);
         }
 
         .quiz-opt.selected {
@@ -96,7 +96,7 @@
 
         .input-group-card h3 {
             margin-bottom: 24px;
-            font-family: 'Fraunces', serif;
+            font-family: 'Libre Baskerville', serif;
             color: var(--brand-navy);
             display: flex;
             align-items: center;
@@ -143,11 +143,11 @@
             transition: background 0.3s ease;
         }
 
-        .status-hero.positive { background: #e6f3f0; color: var(--brand-teal); }
+        .status-hero.positive { background: #F9EFD8; color: var(--brand-teal); }
         .status-hero.warning { background: #fff8e6; color: var(--brand-gold); }
         .status-hero.negative { background: #feebe8; color: var(--brand-red); }
 
-        .status-hero h2 { font-size: 3rem; font-family: 'Fraunces', serif; margin: 8px 0; }
+        .status-hero h2 { font-size: 3rem; font-family: 'Libre Baskerville', serif; margin: 8px 0; }
         .status-hero p { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0; }
 
         .viz-toggle {
@@ -194,7 +194,7 @@
         }
 
         .flow-col { flex: 1; }
-        .flow-val { font-size: 1.8rem; font-weight: 800; font-family: 'Fraunces', serif; margin-top: 8px; }
+        .flow-val { font-size: 1.8rem; font-weight: 800; font-family: 'Libre Baskerville', serif; margin-top: 8px; }
         .flow-arrow { font-size: 2rem; color: #ddd; }
 
         /* Insights */
@@ -294,7 +294,7 @@
             <div id="step-quiz" class="step-container active">
                 <div class="quiz-card">
                     <span class="subheading">Step 1 of 2</span>
-                    <h2 style="font-family: 'Fraunces', serif; margin-top: 8px;">Where are you studying?</h2>
+                    <h2 style="font-family: 'Libre Baskerville', serif; margin-top: 8px;">Where are you studying?</h2>
                     <p>This helps us set realistic rent and cost-of-living benchmarks for your city.</p>
                     
                     <div class="quiz-options">
@@ -461,7 +461,7 @@
                 </div>
 
                 <div class="insights-card" id="insights-container">
-                    <h3 style="font-family: 'Fraunces', serif; margin-bottom: 24px;">Smart Insights</h3>
+                    <h3 style="font-family: 'Libre Baskerville', serif; margin-bottom: 24px;">Smart Insights</h3>
                     <div id="insights-list">
                         <!-- Insights will be injected here -->
                     </div>
@@ -568,7 +568,7 @@
                     labels: ['Rent', 'Groceries', 'Dining', 'Transport', 'Comms', 'Education', 'Debt', 'Lifestyle', 'Other'],
                     datasets: [{
                         data: [rent, groceries, dining, transport, comms, books+tuition, debt, fun+care+subs, other+savings],
-                        backgroundColor: ['#1a2b3b', '#1A6B5A', '#4DA191', '#E8A020', '#546e7a', '#78909c', '#cfd8dc', '#b0bec5', '#eceff1'],
+                        backgroundColor: ['#130000', '#6B0F11', '#EBCB80', '#DEAA31', '#546e7a', '#78909c', '#cfd8dc', '#b0bec5', '#eceff1'],
                         borderWidth: 0
                     }]
                 },
@@ -595,9 +595,9 @@
                     datasets: [{
                         data: actuals.map(a => a * 100),
                         backgroundColor: actuals.map((a, i) => {
-                            if (a > targets[i] * 1.25) return '#E8614A';
-                            if (a > targets[i]) return '#E8A020';
-                            return '#1A6B5A';
+                            if (a > targets[i] * 1.25) return '#CB2026';
+                            if (a > targets[i]) return '#DEAA31';
+                            return '#6B0F11';
                         }),
                         borderRadius: 6
                     }]
@@ -637,7 +637,7 @@
             const list = document.getElementById('insights-list');
             list.innerHTML += `
                 <div class="insight-item">
-                    <div class="insight-icon" style="background: #e6f3f0; color: var(--primary); font-weight: 800; font-size: 0.8rem;">i</div>
+                    <div class="insight-icon" style="background: #F9EFD8; color: var(--primary); font-weight: 800; font-size: 0.8rem;">i</div>
                     <p style="font-size: 0.95rem; line-height: 1.5;">${text}</p>
                 </div>
             `;

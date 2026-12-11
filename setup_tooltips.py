@@ -406,7 +406,7 @@ popup_css = """
 }
 
 .financial-term:hover {
-    background-color: rgba(26, 107, 90, 0.1);
+    background-color: rgba(107, 15, 17, 0.1);
     border-radius: 4px;
 }
 
@@ -424,7 +424,7 @@ popup_css = """
     opacity: 0;
     transform: translateY(10px);
     transition: opacity 0.3s ease, transform 0.3s ease;
-    border: 1px solid rgba(26, 107, 90, 0.1);
+    border: 1px solid rgba(107, 15, 17, 0.1);
     font-size: 0.95rem;
 }
 
@@ -445,7 +445,7 @@ popup_css = """
 .financial-term-popup .popup-header strong {
     color: var(--primary);
     font-size: 1.1rem;
-    font-family: 'Fraunces', serif;
+    font-family: 'Libre Baskerville', serif;
 }
 
 .financial-term-popup .close-btn {
