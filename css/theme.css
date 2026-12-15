@@ -1,0 +1,186 @@
+/* ============================================================
+   IBERIAN PACIFIC TEXT RULES, as on iberianpacific.ca.
+   Loaded last on every page.
+
+   Light is the default. Dark areas (maroon or black backgrounds)
+   switch the variables below, and a white card inside a dark
+   area switches them back. Each rule only reads the variables,
+   so text always follows its nearest background.
+
+   #x#x#x is never matched. It lifts specificity above older
+   page rules that use IDs and !important.
+   ============================================================ */
+
+:root {
+  --red: #CB2026;
+  --dark-red: #6B0F11;
+  --gold: #DEAA31;
+  --light-grey: #DFD9D9;
+  --brand-white: #F8F7F7;
+  --black: #130000;
+  --text-muted: #4A4444;
+  --font-display: "Libre Baskerville", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+body,
+.teaser-preview-card {
+  --t-eyebrow: var(--dark-red);
+  --t-head: var(--black);
+  --t-body: var(--text-muted);
+  --t-link: var(--dark-red);
+}
+
+:is(.page-header, .calc-hero, .callout-box, .assessment-teaser-section, .counselling-banner, .investor-profile-card, .results-cta, .accordion-header.active, .what-if-box) {
+  --t-eyebrow: var(--gold);
+  --t-head: var(--brand-white);
+  --t-body: var(--light-grey);
+  --t-link: var(--gold);
+}
+
+.assessment-teaser-section .teaser-preview-card,
+.page-header.on-light {
+  --t-eyebrow: var(--dark-red);
+  --t-head: var(--black);
+  --t-body: var(--text-muted);
+  --t-link: var(--dark-red);
+}
+
+/* ── Fonts ──────────────────────────────────────────────── */
+body { font-family: var(--font-body); }
+
+:is(h1, h2, h3, h4, h5, .display-font) { font-family: var(--font-display) !important; }
+
+/* ── Eyebrow labels: uppercase, letter-spaced, short line ── */
+:is(body, #x#x#x) :is(.subheading, .card-tag, .article-tag, .article-category, .category, .section-badge, .compare-tag, .question-section-badge) {
+  color: var(--t-eyebrow) !important;
+  letter-spacing: .18em !important;
+  text-transform: uppercase;
+}
+
+:is(body, #x#x#x) .subheading {
+  display: inline-flex !important;
+  align-items: center;
+  gap: .6rem;
+  font-size: 16px !important;
+}
+
+:is(body, #x#x#x) .subheading::before {
+  content: "";
+  width: 34px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--t-eyebrow), transparent);
+  flex-shrink: 0;
+}
+
+/* Centred headers keep the line on the left of a centred label */
+.section-header-centered .subheading,
+.hero-content .subheading { justify-content: center; }
+
+:is(body, #x#x#x) :is(.card-tag, .article-tag, .article-category, .category, .section-badge, .compare-tag, .question-section-badge, .stat-label, .step-label, .rc-label, .debt-row-label) {
+  font-size: 14px !important;
+}
+
+/* ── Headings ───────────────────────────────────────────── */
+:is(body, #x#x#x) :is(h1, h2, h3, h4, h5):not(nav *) {
+  color: var(--t-head) !important;
+}
+
+/* ── Body text ──────────────────────────────────────────── */
+:is(body, #x#x#x) :is(p, li, dd, dt, td, th, label, figcaption, small, blockquote, .footer-disclaimer, .article-meta span, .question-counter, .teaser-wellness-label, .compare-stat, .score-ring-container p):not(nav *, .warn-banner *, .success-banner *, .result-callout *, .status-hero *, [style*="color"]):not(.warn-banner, .success-banner) {
+  color: var(--t-body) !important;
+}
+
+:is(body, #x#x#x) :is(p, li) :is(strong, em, b, i):not([style*="color"]) {
+  color: inherit !important;
+}
+
+:is(body, #x#x#x) p:not(nav *) { line-height: 1.6 !important; }
+
+/* ── Links ──────────────────────────────────────────────── */
+:is(body, #x#x#x) a:not(.btn, [class*="btn"], .logo, .calc-tile, .article-card, :has(h1, h2, h3, h4, img, div)):not(nav *, .nav-links *) {
+  color: var(--t-link) !important;
+}
+
+:is(body, #x#x#x) a:not(.btn, [class*="btn"], .logo, :has(h1, h2, h3, h4, img, div)):not(nav *):is(:hover, :focus-visible) {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+/* ── Chips on dark ──────────────────────────────────────── */
+:is(body, #x#x#x) :is(.teaser-pill, .calc-hero-pill, .profile-tag, .boc-badge) {
+  background: rgba(255, 255, 255, .14) !important;
+  border-color: rgba(255, 255, 255, .2) !important;
+  color: var(--brand-white) !important;
+}
+
+/* ── Main buttons: gold with white text, as on iberianpacific.ca ── */
+:is(body, #x#x#x) :is(.btn-primary, .btn-secondary) {
+  background: linear-gradient(90deg, #E5BC5D 0%, #DEAA31 100%) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #DEAA31 !important;
+  box-shadow: 0 4px 14px rgba(222, 170, 49, .35) !important;
+  font-weight: 700 !important;
+}
+
+:is(body, #x#x#x) :is(.btn-primary, .btn-secondary):is(:hover, :focus-visible) {
+  background: linear-gradient(90deg, #E5BC5D 0%, #DEAA31 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 20px rgba(222, 170, 49, .5) !important;
+}
+
+/* Maroon controls keep brand white text */
+:is(body, #x#x#x) :is(.filter-btn.active, .copy-btn, .btn-next, .accordion-header.active, .step-circle.active, .step-circle.completed) {
+  color: var(--brand-white) !important;
+}
+
+/* ── Wordmark: the Student Financial name in the brand serif ── */
+.logo-text {
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  color: var(--dark-red) !important;
+}
+
+.logo-subtext { color: var(--text-muted) !important; }
+
+/* ── Reading sizes: intro paragraphs 18px, small text 16px ── */
+:is(body, #x#x#x) :is(.footer-disclaimer, .footer-disclaimer a, .footer-affiliate p, .footer-bottom p, .assessment-disclaimer, .calc-disclaimer, .module-pill p, .question-counter, .question-section-badge, .teaser-pill, .calc-hero-pill, .assessment-feature-pill, .back-link, .boc-badge, .compare-stat, .payoff-list li, .score-ring-container p, .quiz-progress, .success-banner, .warn-banner, .calc-panel p, .compliance-disclaimer p, .input-group-card p, .score-methodology p, .what-if-box p, .slider-header span, .calc-tile p, .article-content p, .article-meta span, .action-link, .teaser-wellness-label, .mindset-level-badge, .form-group label, .field-group label, .field-row label, .investor-profile-card p, .rc-label) {
+  font-size: 16px !important;
+}
+
+:is(body, #x#x#x) .calc-panel ul li { font-size: 16px !important; }
+
+/* Intro paragraph under a section heading */
+:is(body, #x#x#x) :is(h1, h2) + p:not(nav *, .hero-content *, .article-body *, .quiz-header *) {
+  font-size: 18px !important;
+}
+
+/* Glossary terms follow the link colour of their background */
+:is(body, #x#x#x) .financial-term {
+  color: var(--t-link) !important;
+  text-decoration-color: var(--t-link) !important;
+}
+
+/* Steps not yet reached: muted text, not pale grey */
+:is(body, #x#x#x) :is(.step-label, .step-circle):not(.active, .completed) {
+  color: var(--text-muted) !important;
+}
+:is(body, #x#x#x) .step-item:is(.active, .completed) .step-label { color: var(--dark-red) !important; }
+
+/* Header: room for the wordmark beside the menu */
+.nav-content .logo-text { font-size: 1.2rem; }
+:is(body, #x#x#x) :is(.calc-hero-pill, .teaser-pill, .profile-tag, .boc-badge) .financial-term {
+  color: inherit !important;
+  text-decoration-color: currentColor !important;
+}
+
+/* Panel titles are headings too */
+:is(body, #x#x#x) .calc-panel-title { color: var(--t-head) !important; }
+
+@media (max-width: 600px) {
+  :is(body, #x#x#x) .subheading { letter-spacing: .12em !important; font-size: 14px !important; }
+  .hero-content .subheading::before,
+  .section-header-centered .subheading::before { display: none; }
+}
